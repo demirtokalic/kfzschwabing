@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="260" viewBox="0 0 260 260" role="img" aria-label="Schwabinger KFZ Zeichen">
+  <defs>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#60A5FA"/>
+      <stop offset=".55" stop-color="#2563EB"/>
+      <stop offset="1" stop-color="#1E3A8A"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F8FAFC"/>
+      <stop offset=".55" stop-color="#CBD5E1"/>
+      <stop offset="1" stop-color="#64748B"/>
+    </linearGradient>
+  </defs>
+  <rect width="260" height="260" rx="58" fill="#08111F"/>
+  <path d="M61 145 L81 99 C88 84 101 75 119 75 H166 C184 75 197 85 204 102 L221 145" fill="none" stroke="url(#blue)" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M55 145 H218 C229 145 238 154 238 165 V185 C238 196 229 205 218 205 H198 M86 205 H64 C53 205 44 196 44 185 V165 C44 154 48 145 55 145 Z" fill="none" stroke="url(#metal)" stroke-width="16" stroke-linecap="round"/>
+  <circle cx="96" cy="205" r="24" fill="#0F172A" stroke="#F8FAFC" stroke-width="10"/>
+  <circle cx="188" cy="205" r="24" fill="#0F172A" stroke="#F8FAFC" stroke-width="10"/>
+  <path d="M109 121 H181" stroke="#93C5FD" stroke-width="10" stroke-linecap="round"/>
+  <text x="130" y="62" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="950" fill="#F8FAFC" text-anchor="middle">KFZ</text>
+</svg>
